@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: liquidity-society
+    runtime: node
+    plan: free
+    buildCommand: npm install && npm run build
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: ADMIN_PASSCODE
+        sync: false
+      - key: GEMINI_API_KEY
+        sync: false

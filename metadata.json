@@ -1,0 +1,6 @@
+{
+  "name": "Liquidity Society",
+  "description": "Trading education, live signals, copy & bot trading, AI trading assistant, market tools, and community referral network.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

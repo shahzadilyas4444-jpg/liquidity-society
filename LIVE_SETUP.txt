@@ -1,0 +1,31 @@
+LIQUIDITY SOCIETY — DESKTOP & 100% FREE LIVE HOSTING GUIDE
+============================================================
+
+1. RUN ON YOUR DESKTOP (WINDOWS / MAC / LINUX):
+   - Install Node.js 20+ (free from https://nodejs.org)
+   - Open this folder in Terminal / Command Prompt
+   - Run:
+       npm install
+       npm run build
+       npm start
+   - Open http://localhost:3000 in your browser.
+
+2. PUT IT LIVE ON THE INTERNET 100% FREE (NO CREDIT CARD):
+   - Upload this extracted folder to a free GitHub repository.
+   - Sign up free at https://render.com (no credit card required).
+   - Click "New +" -> "Blueprint" (or "Web Service") and connect your repo.
+     (render.yaml is already included for 1-click setup!)
+   - Or manually enter:
+       Build Command: npm install && npm run build
+       Start Command: npm start
+   - Add Environment Variables:
+       NODE_ENV = production
+       ADMIN_PASSCODE = your-chosen-owner-passcode
+       GEMINI_API_KEY = your-free-key-from-aistudio.google.com/apikey
+   - Deploy! You get a permanent free live HTTPS URL.
+
+3. MANAGE LIVE DATA & BACKUPS:
+   - Click "Admin Desk" at the top of the website to manage signals,
+     team admins + controls, brokers, reviews ($1/star), and CMS design.
+   - Use "Download & Go Live -> Download Backup (.json)" anytime to save
+     your live data and restore it on any server in 1 click.
